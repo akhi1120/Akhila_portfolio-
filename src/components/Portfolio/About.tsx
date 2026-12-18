@@ -18,7 +18,7 @@ const About = () => {
             <div className="relative">
               <div className="relative">
                 <img 
-                  src="/lovable-uploads/d91ded3d-1059-4c44-8bc1-f7d65e99a765.png" 
+                  src="/lovable-uploads/akhila-profile.jpg" 
                   alt="Akhila Rekulapadu" 
                   className="w-full max-w-md mx-auto rounded-2xl shadow-2xl"
                 />
@@ -31,39 +31,44 @@ const About = () => {
             <div className="space-y-6">
               <div>
                 <h3 className="text-2xl font-bold text-foreground mb-4">
-                  Passionate Data Scientist & AI Innovator
+                  Data Scientist & AI/ML Engineer
                 </h3>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  I'm a skilled Data Science professional with a strong foundation in Machine Learning, 
-                  Deep Learning, Natural Language Processing, and Generative AI. My journey in data science 
-                  is driven by curiosity and a passion for solving real-world problems through innovative 
-                  AI solutions.
+                  I'm a Data Scientist with 2 years of experience across Machine Learning, Generative AI,
+                  NLP and Python-based automation. I currently work as a Junior Data Scientist at SustainCred,
+                  building AI-powered solutions for carbon credit and sustainability applications.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  With expertise in Python, TensorFlow, LangChain, and MLOps, I specialize in building 
-                  and optimizing data pipelines, developing predictive models, and creating AI-powered 
-                  applications. I have hands-on experience with LLMs, RAG systems, and advanced NLP 
-                  techniques including BERT and LSTM.
+                  My work spans recommendation systems, RAG applications, LLM-powered document generation
+                  workflows, Monte Carlo simulation models, chatbots and data validation pipelines. I work
+                  with Python, SQL, scikit-learn, TensorFlow, PyTorch, LangChain and Streamlit, and I enjoy
+                  turning complex, rule-heavy domains into reliable, traceable software.
                 </p>
                 <p className="text-muted-foreground leading-relaxed">
-                  Currently pursuing opportunities to apply my technical expertise in impactful data 
-                  science roles, I'm committed to leveraging AI to drive business intelligence and 
-                  informed decision-making.
+                  Before SustainCred, I built ML and NLP systems through internships at Megaminds IT Services,
+                  Elevate Labs (Best Performer) and RamanaSoft, covering intrusion detection, sentiment analysis,
+                  fraud detection and RAG-based chatbots. I'm NVIDIA DLI certified in Transformer-based NLP.
                 </p>
               </div>
 
               {/* Quick Stats */}
-              <div className="grid grid-cols-2 gap-6 mt-8">
+              <div className="grid grid-cols-3 gap-4 mt-8">
                 <Card className="bg-card border-border">
-                  <CardContent className="p-6 text-center">
-                    <div className="text-3xl font-bold text-primary mb-2">5+</div>
-                    <div className="text-muted-foreground">Projects Completed</div>
+                  <CardContent className="p-4 text-center">
+                    <div className="text-3xl font-bold text-primary mb-2">2</div>
+                    <div className="text-muted-foreground text-sm">Years of Experience</div>
                   </CardContent>
                 </Card>
                 <Card className="bg-card border-border">
-                  <CardContent className="p-6 text-center">
-                    <div className="text-3xl font-bold text-secondary mb-2">3</div>
-                    <div className="text-muted-foreground">Internships</div>
+                  <CardContent className="p-4 text-center">
+                    <div className="text-3xl font-bold text-secondary mb-2">4</div>
+                    <div className="text-muted-foreground text-sm">Internships</div>
+                  </CardContent>
+                </Card>
+                <Card className="bg-card border-border">
+                  <CardContent className="p-4 text-center">
+                    <div className="text-3xl font-bold text-primary mb-2">5+</div>
+                    <div className="text-muted-foreground text-sm">Projects Completed</div>
                   </CardContent>
                 </Card>
               </div>

@@ -50,9 +50,9 @@ const Skills = () => {
       icon: GitBranch,
       skills: [
         { name: "Git", icon: GitBranch },
-        { name: "MLOps", icon: Target },
         { name: "Hugging Face", icon: Brain },
-        { name: "DuckDuckGo API", icon: Search }
+        { name: "MLflow", icon: Target },
+        { name: "Django REST Framework", icon: Code }
       ]
     },
     {
@@ -65,7 +65,8 @@ const Skills = () => {
         { name: "Pandas", icon: Database },
         { name: "Scikit-Learn", icon: Cpu },
         { name: "TensorFlow", icon: Brain },
-        { name: "PyTorch", icon: Brain }
+        { name: "PyTorch", icon: Brain },
+        { name: "Streamlit", icon: Zap }
       ]
     },
     {
@@ -75,7 +76,18 @@ const Skills = () => {
         { name: "LSTM", icon: Brain },
         { name: "RAG", icon: Search },
         { name: "BERT", icon: MessageSquare },
-        { name: "Prompt Engineering", icon: Lightbulb }
+        { name: "Prompt Engineering", icon: Lightbulb },
+        { name: "FAISS & ChromaDB", icon: Database }
+      ]
+    },
+    {
+      title: "Domain Expertise",
+      icon: Target,
+      skills: [
+        { name: "Carbon Credit Methodologies (Gold Standard, Verra)", icon: Search },
+        { name: "Monte Carlo Simulation", icon: BarChart3 },
+        { name: "PDD & Additionality Analysis", icon: FileCode },
+        { name: "Recommendation & Rule-Based Systems", icon: Cpu }
       ]
     }
   ];
@@ -139,6 +151,7 @@ const Skills = () => {
                       <li>• Advanced NLP and text processing</li>
                       <li>• Deep learning model optimization</li>
                       <li>• AI-powered application development</li>
+                      <li>• LLM workflows, RAG and chatbot systems</li>
                     </ul>
                   </div>
                   <div>

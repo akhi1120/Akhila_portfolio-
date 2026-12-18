@@ -13,7 +13,7 @@ const Footer = () => {
                 <div className="text-primary text-lg">HILA</div>
               </div>
               <p className="text-muted-foreground leading-relaxed">
-                Aspiring Data Scientist & AI Enthusiast passionate about leveraging 
+                Data Scientist & AI/ML Engineer passionate about leveraging 
                 technology to solve real-world problems and drive innovation.
               </p>
             </div>
@@ -102,7 +102,7 @@ const Footer = () => {
           {/* Bottom Bar */}
           <div className="border-t border-border mt-12 pt-8 flex flex-col md:flex-row items-center justify-between">
             <p className="text-muted-foreground text-sm">
-              © 2025 Akhila Rekulapadu. All rights reserved.
+              © 2026 Akhila Rekulapadu. All rights reserved.
             </p>
             <p className="text-muted-foreground text-sm flex items-center mt-4 md:mt-0">
               Made with <Heart className="w-4 h-4 mx-1 text-red-500" /> using React & TypeScript

@@ -39,9 +39,9 @@ const Hero = () => {
           <div className="w-48 h-48 mx-auto rounded-full overflow-hidden border-4 border-accent bg-gradient-accent p-1">
             <div className="w-full h-full rounded-full overflow-hidden">
               <img 
-                src="/lovable-uploads/d91ded3d-1059-4c44-8bc1-f7d65e99a765.png" 
+                src="/lovable-uploads/akhila-profile.jpg" 
                 alt="Akhila Rekulapadu" 
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover object-top"
               />
             </div>
           </div>
@@ -55,14 +55,14 @@ const Hero = () => {
         <div className="flex items-center justify-center mb-8">
           <div className="h-px bg-primary w-16 mr-4"></div>
           <p className="text-xl md:text-2xl text-muted-foreground">
-            Aspiring Data Scientist & AI Enthusiast
+            Data Scientist | AI/ML Engineer
           </p>
           <div className="h-px bg-primary w-16 ml-4"></div>
         </div>
 
         <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8">
-          Passionate about leveraging AI and machine learning to drive business intelligence and decision-making. 
-          Skilled in Python, deep learning, NLP, and generative AI with hands-on experience in real-world projects.
+          Junior Data Scientist at SustainCred, building AI-powered solutions for carbon credit and sustainability. 
+          Experienced in Python, machine learning, NLP, LLMs and RAG, with hands-on work in recommendation systems, Monte Carlo simulation and chatbots.
         </p>
 
         {/* Social Links */}

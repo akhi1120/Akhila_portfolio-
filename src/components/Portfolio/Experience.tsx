@@ -5,48 +5,73 @@ import { Building, Calendar, MapPin } from "lucide-react";
 const Experience = () => {
   const experiences = [
     {
-      role: "Developer Trainee Intern",
-      company: "MEGAMINDS IT SERVICES",
-      duration: "July 2025 - Present",
+      role: "Junior Data Scientist",
+      company: "SustainCred",
+      duration: "May 2026 - Present",
       location: "Remote",
       type: "Current",
-      description: "Data Science Research Internship focusing on academic content development and coding assignments.",
+      description: "Developing AI-powered solutions for carbon credit and sustainability applications, from uncertainty modelling to LLM-driven project documentation.",
       responsibilities: [
-        "Developing code-based academic content for research articles and projects",
-        "Creating solutions for university-standard coding assignments",
-        "Ensuring original and copyright-free research solutions",
-        "Working with mentorship on advanced AI and ML concepts"
+        "Built a Python-based uncertainty engine for forestry, agriculture, waste management, renewable energy and energy efficiency projects using Monte Carlo simulation, analytical propagation, confidence intervals and conservativeness assessment",
+        "Developed LLM-powered Project Design Document (PDD) generation workflows with validation and quality checks, reducing manual document preparation effort",
+        "Built a carbon methodology recommendation system using rule-based eligibility checks, filtering and scoring logic for consistent, traceable methodology selection",
+        "Developed and enhanced an internal carbon analytics platform (Python, Streamlit) supporting end-to-end project evaluation and reporting",
+        "Built chatbot interfaces to capture project information and guide users through assessment workflows; automated SDG, stakeholder and safeguarding report tables",
+        "Implemented data validation and QA workflows to catch missing or inconsistent project inputs before report generation",
+        "Researched digital MRV approaches using satellite and remote sensing data across forestry, agriculture, waste and industrial decarbonization projects"
+      ]
+    },
+    {
+      role: "Data Science Intern",
+      company: "SustainCred",
+      duration: "Nov 2025 - May 2026",
+      location: "Remote",
+      type: "Completed",
+      description: "Researched carbon methodologies and built the structured datasets and workflows behind internal recommendation and assessment tools.",
+      responsibilities: [
+        "Researched Gold Standard and Verra carbon methodologies covering eligibility, baseline, monitoring and additionality requirements",
+        "Created and validated structured methodology datasets for internal recommendation and assessment tools",
+        "Developed Python-based automation workflows for project evaluation and PDD preparation",
+        "Worked with LLMs and chatbot workflows for automated carbon project documentation and information collection"
+      ]
+    },
+    {
+      role: "Developer Trainee Intern",
+      company: "Megaminds IT Services",
+      duration: "Jul 2025 - Oct 2025",
+      location: "Remote",
+      type: "Completed",
+      description: "Built and evaluated machine learning and NLP models across security, retail and social media data.",
+      responsibilities: [
+        "Built a hybrid intrusion detection system combining Random Forest, Gradient Boosting, LSTM and DistilBERT, achieving 96.2% F1-score and 99.85% ROC-AUC",
+        "Developed a customer value classification model with RFM-style features and Logistic Regression, achieving 87% accuracy and 0.91 ROC-AUC",
+        "Built an end-to-end Twitter sentiment analysis pipeline combining NLP preprocessing with deep learning and traditional ML classifiers"
+      ]
+    },
+    {
+      role: "AI & ML Intern - Best Performer",
+      company: "Elevate Labs (Skill India - MSME Recognized Program)",
+      duration: "Apr 2025 - May 2025",
+      location: "Remote",
+      type: "Completed",
+      description: "Skill India & MSME recognized program focusing on practical machine learning applications.",
+      responsibilities: [
+        "Applied Python to real-world datasets: preprocessing, feature engineering, EDA and model development with scikit-learn",
+        "Built Logistic Regression, KNN, Decision Tree and K-Means models, plus a deep learning Speech Emotion Detection system",
+        "Recognized as Best Performer for high-quality projects and strong analytical and problem-solving skills"
       ]
     },
     {
       role: "Data Science Intern",
       company: "RamanaSoft IT Services",
-      duration: "Nov 2024 - April 2025",
+      duration: "Nov 2024 - Apr 2025",
       location: "Hyderabad",
       type: "Completed",
-      description: "Comprehensive data science role involving deep learning, NLP, and AI-powered applications.",
+      description: "Data science role covering deep learning, NLP, MLOps and Generative AI / RAG applications.",
       responsibilities: [
-        "Designed and deployed deep learning models using Python and TensorFlow",
-        "Developed LLM-based applications using LangChain and LlamaIndex",
-        "Implemented RAG systems with SQL for real-time insights",
-        "Built generative AI-powered chatbot using NLP and OpenAI's GPT models",
-        "Optimized data pipelines reducing processing time by 30%",
-        "Applied BERT and LSTM for enhanced NLP accuracy"
-      ]
-    },
-    {
-      role: "AI & ML Intern - Best Performer",
-      company: "Elevate Labs",
-      duration: "April 2025 - May 2025",
-      location: "Remote",
-      type: "Completed",
-      description: "Skill India & MSME recognized program focusing on practical machine learning applications.",
-      responsibilities: [
-        "Applied ML concepts to real-world datasets with classification and regression models",
-        "Built Speech Emotion Detection system using audio signal processing",
-        "Developed models using Logistic Regression, KNN, Decision Trees, and K-Means",
-        "Performed data preprocessing and feature selection on structured/unstructured data",
-        "Recognized as Best Performer for consistent high-quality solutions"
+        "Developed deep learning models, automated preprocessing pipelines and feature engineering with Python, TensorFlow and scikit-learn",
+        "Built Generative AI and RAG applications with LangChain, LlamaIndex, OpenAI GPT, FAISS, ChromaDB and SQL for semantic search and context-aware chatbots",
+        "Built ML workflows with MLflow (experiment tracking, model versioning, tuning) and applied BERT, LSTM and ROUGE-based evaluation to improve NLP accuracy"
       ]
     }
   ];
@@ -120,7 +145,7 @@ const Experience = () => {
                       <p className="text-muted-foreground mb-4">{exp.description}</p>
                       
                       <ul className="space-y-2">
-                        {exp.responsibilities.slice(0, 3).map((resp, respIndex) => (
+                        {exp.responsibilities.slice(0, exp.type === "Current" ? 7 : 4).map((resp, respIndex) => (
                           <li key={respIndex} className="text-sm text-muted-foreground flex items-start">
                             <span className="w-2 h-2 bg-primary rounded-full mt-2 mr-3 flex-shrink-0"></span>
                             {resp}
@@ -163,6 +188,10 @@ const Experience = () => {
               <div className="mt-12">
                 <h3 className="text-xl font-bold text-foreground mb-6">Certifications</h3>
                 <div className="space-y-3">
+                  <div className="flex items-center">
+                    <span className="w-2 h-2 bg-accent rounded-full mr-3"></span>
+                    <span className="text-muted-foreground">NVIDIA DLI Certified - Introduction to Transformer-Based Natural Language Processing (2026)</span>
+                  </div>
                   <div className="flex items-center">
                     <span className="w-2 h-2 bg-accent rounded-full mr-3"></span>
                     <span className="text-muted-foreground">AI & ML Internship Certificate - Best Performer (Elevate Labs)</span>
